@@ -1,0 +1,10 @@
+# ---- OS / editor clutter ----
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
+
+# ---- Local logs / temporary files ----
+*.log
+*.tmp
